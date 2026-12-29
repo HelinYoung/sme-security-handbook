@@ -4,7 +4,13 @@
 
 > 适合只有一两名 IT 人员、依赖外包运维，或正在把 AI 接入财务和业务系统的团队。首版 · 2026 年 12 月 · 持续更新
 
-[零基础起步](docs/first-day.md)　·　[7 节实战课](#learn)　·　[18 类开源工具](catalog/README.md)　·　[4 道离线练习](examples/walkthrough.md)　·　[30 天计划](docs/roadmap.md)
+[零基础起步](docs/first-day.md)　·　[7 节实战课](#learn)　·　[18 类开源工具](catalog/README.md)　·　[4 道离线练习](examples/walkthrough.md)　·　[3 天极速落地计划](docs/quickstart.md)　·　[30 天长期落地计划](docs/roadmap.md)
+
+## 选一条路线开始
+
+**[3 天极速落地计划](docs/quickstart.md)**　先选最怕停的一条业务。第 1 天查账号和付款，第 2 天恢复一份资料，第 3 天验证主联系人缺席时谁能接手。
+
+**[30 天长期落地计划](docs/roadmap.md)**　把试点扩展到其他系统、门店和外包服务，落实权限隔离、持续监测、AI 授权和应急演练。前 3 天已计入，做过极速计划可直接[从第 4 天继续](docs/roadmap.md#day4)。
 
 ## 复制这段给 AI
 
@@ -12,6 +18,7 @@
 请打开 https://github.com/HelinYoung/sme-security-handbook
 请读取 AGENTS.md 和 docs/check.md，带我做一次企业安全自查。先说你能看见什么，不能假装访问了我的电脑或内网。
 只在我已授权的范围内做只读核对，优先利用现有证据。先判断是否有正在发生的异常。每次最多问一个关键问题，不让我填表。
+如我指定落地计划，按 docs/quickstart.md（3 天）或 docs/roadmap.md（30 天）带我做当天任务，最后给出下次接续摘要。
 重点查付款、管理员和外包权限、备份恢复、补丁、夜间响应、AI 应用和服务账户。
 不上传资料，不探测其他主机，不改配置。证据不足写未知。每轮给我具体发现和下一步，最后给出今天先做的三件事、责任角色和复验办法。读不到仓库时明确说明，请我粘贴自查指引。
 ```
@@ -38,7 +45,8 @@
 | 想解决的问题 | 从这里开始 | 做完应得到什么 |
 | --- | --- | --- |
 | 没有专职安全团队，怎么查 | [自查方法](docs/check.md) · [虚构对话](examples/walkthrough.md) | 哪些有证据、哪些没覆盖、谁先处理 |
-| 一个月能建起什么 | [30 天实施计划](docs/roadmap.md) | 每周交付物和业务验收人 |
+| 时间紧，先保护哪条业务 | [3 天极速落地计划](docs/quickstart.md) | 付款复核、样本恢复、备用联系人演练 |
+| 怎么把试点推广到全公司 | [30 天长期落地计划](docs/roadmap.md) | 分阶段验收、联合演练及次月安排 |
 | 经费有限，如何自建 | [Keycloak、Wazuh、restic](docs/opensource.md) · [恢复实验](tools/restore-drill.sh) | 授权、告警和恢复都能实际验证 |
 | 堡垒机或 ERP 出问题怎么办 | [限制单点失守范围](docs/architecture.md) | 管理通道失效后仍然独立的控制 |
 | 买哪些产品、怎么验收 | [供应商与产品选型](docs/vendors.md) | 产品边界、试用任务和退出条件 |
